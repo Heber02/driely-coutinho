@@ -33,3 +33,5 @@ use the editor.
 - Keep this institutional landing page on the index route with reusable branding elements under src/components; the experience is one continuous page, not separate section routes.
 - Keep the visual system in src/styles.css with semantic color and typography tokens; this preserves editorial consistency across screen sizes.
 - Contact actions use ordinary external WhatsApp links with the supplied prefilled message; no backend or authentication is needed.
+
+- Import page photographs from local binary files in src/assets, not Lovable asset pointers or remote URLs, so external deployments remain self-contained.
