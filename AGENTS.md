@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep this institutional landing page on the index route with reusable branding elements under src/components; the experience is one continuous page, not separate section routes.
+- Keep the visual system in src/styles.css with semantic color and typography tokens; this preserves editorial consistency across screen sizes.
+- Contact actions use ordinary external WhatsApp links with the supplied prefilled message; no backend or authentication is needed.
