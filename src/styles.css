@@ -94,7 +94,8 @@
 .values-strip { display: flex; justify-content: center; align-items: center; gap: 65px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 25px 20px; font-size: 9px; letter-spacing: 4px; }
 .values-strip > span:nth-child(even) { font-size: 20px; color: var(--gold); letter-spacing: 0; }
 .section-space { padding-block: 104px; }
-.about-section { display: grid; grid-template-columns: .9fr 1.1fr; gap: 100px; align-items: center; }
+.about-section { display: block; }
+.about-section .about-copy { max-width: 640px; margin-inline: auto; }
 .about-visual { padding: 0 25px 20px 0; position: relative; }
 .about-visual::before { content: ''; position: absolute; inset: 35px 0 0 35px; border: 1px solid var(--champagne); }
 .about-photo { height: 440px; overflow: hidden; position: relative; }
@@ -144,11 +145,12 @@ h2 { font-size: 46px; line-height: 1.08; letter-spacing: -1px; }
 .faq-question { flex: 1; }
 .faq-answer { font-size: 11px; color: var(--muted-foreground); line-height: 1.9; padding-left: 35px; padding-right: 20px; padding-bottom: 26px; }
 .final-section { background: var(--accent); overflow: hidden; }
-.final-inner { text-align: center; position: relative; padding-block: 70px 82px; }
+.final-inner { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; align-items: center; text-align: center; position: relative; padding-block: 70px 82px; }
+.final-copy { min-width: 0; }
 .final-inner .eyebrow { justify-content: center; position: relative; z-index: 1; }
 .final-spark { font-family: var(--font-serif); font-size: 47px; color: var(--muted-foreground); line-height: 1; display: block; margin-bottom: 23px; }
 .final-inner h2 { font-size: 60px; position: relative; z-index: 1; margin-top: 21px; }
-.final-inner > p:not(.eyebrow) { font-size: 12px; line-height: 1.9; color: var(--muted-foreground); margin-top: 24px; position: relative; z-index: 1; }
+.final-copy > p:not(.eyebrow) { font-size: 12px; line-height: 1.9; color: var(--muted-foreground); margin-top: 24px; position: relative; z-index: 1; }
 .final-inner .contact-button { position: relative; z-index: 1; margin-top: 28px; }
 .final-watermark { position: absolute; right: -25px; bottom: -106px; font-family: var(--font-serif); font-size: 330px; letter-spacing: -30px; color: var(--foreground); opacity: .045; pointer-events: none; }
 .footer-main { padding-block: 43px 35px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
@@ -236,11 +238,11 @@ h2 { font-size: 46px; line-height: 1.08; letter-spacing: -1px; }
   .faq-heading > p:not(.eyebrow) { font-size: 12px; margin-top: 19px; }
   .faq-trigger { font-size: 12px; padding-block: 22px; gap: 12px; }
   .faq-answer { font-size: 12px; padding-left: 31px; }
-  .final-inner { padding-block: 49px 59px; }
+  .final-inner { grid-template-columns: 1fr; gap: 45px; padding-block: 49px 59px; }
   .final-spark { font-size: 39px; margin-bottom: 20px; }
   .final-inner .eyebrow { font-size: 7px; letter-spacing: 1.5px; }
   .final-inner h2 { font-size: 43px; margin-top: 18px; }
-  .final-inner > p:not(.eyebrow) { font-size: 12px; margin-top: 21px; max-width: 300px; margin-inline: auto; }
+  .final-copy > p:not(.eyebrow) { font-size: 12px; margin-top: 21px; max-width: 300px; margin-inline: auto; }
   .desktop-break { display: none; }
   .final-watermark { font-size: 220px; right: -16px; bottom: -73px; }
   .footer-main { flex-wrap: wrap; padding-block: 34px 27px; gap: 23px; }
